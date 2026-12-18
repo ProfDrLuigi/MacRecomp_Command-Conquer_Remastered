@@ -8,7 +8,7 @@ Use the existing pinned PCNative environment, with `PCNATIVE_DEPS_ROOT=/Volumes/
 
 Link the two ARM64 hosts with `build_bootstrap.py --steam-wrapper --platform offline --output BUILD --runtime-profile runtime-profile.json`. Supply the pinned native DXVK/COM graphics build through `--graphics-root` for the client and `--instance-server` for the server. Use the existing native dependency options for SDL, FAudio and FreeType. The native map editor can be built with `editor_build.py`.
 
-Assemble a local app using `package_steam_wrapper.py`, specifying the private build location, compatible native frameworks, pinned runtime input folder, native editor and license directories. It builds and signs the launcher, session supervisor and importer and rewrites native dependency paths so the app is relocatable.
+Assemble a local app using `package_steam_wrapper.py`, specifying the private build location, compatible native frameworks, pinned runtime input folder, native editor and license directories, and the previous collection app icon (`--icon /Volumes/Swap/Recomp-Stuff/PCNative/builds/cnc-remastered/assets/AppIcon.icns`). The packager verifies the icon hash and installs it as the bundle icon. It builds and signs the launcher, session supervisor and importer and rewrites native dependency paths so the app is relocatable.
 
 Standalone import uses the folder selected in the launcher. Quiver invokes the same wrapper with `--prepare --game=FOLDER --home=DATA_DIRECTORY`. The app stores all imported files below that root.
 

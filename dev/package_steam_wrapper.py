@@ -25,11 +25,14 @@ def main():
     parser.add_argument("--runtime-input", required=True, type=Path)
     parser.add_argument("--map-editor", required=True, type=Path)
     parser.add_argument("--licenses", required=True, type=Path)
+    parser.add_argument("--icon", required=True, type=Path, help="Collection app icon (.icns)")
     parser.add_argument("--app", required=True, type=Path)
     args = parser.parse_args()
     app = args.app.absolute()
     if app.exists():
         raise ValueError(f"Choose a new assembly path: {app}")
+    if digest(args.icon) != "42fc1af2c7c06f920d551cd5b263d0d6e188c45670eec1fe249a01ee8e5c1ff4":
+        raise ValueError(f"Unexpected collection app icon: {args.icon}")
     contents = app / "Contents"
     macos = contents / "MacOS"
     resources = contents / "Resources"
@@ -39,6 +42,7 @@ def main():
     for name in ("steam-profile.json", "runtime-profile.json", "steam-data.json", "launcher_assets.json"):
         shutil.copy2(PORT / name, resources / name)
     shutil.copy2(PORT / "steam-wrapper-info.plist", contents / "Info.plist")
+    shutil.copy2(args.icon, resources / "AppIcon.icns")
     for row in json.loads((PORT / "runtime-profile.json").read_text())["images"]:
         source = args.runtime_input / row["name"]
         if digest(source) != row["sha256"]:

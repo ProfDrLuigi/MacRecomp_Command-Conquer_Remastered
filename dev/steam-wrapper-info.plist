@@ -6,6 +6,8 @@
 	<string>C&amp;C Remastered Collection</string>
 	<key>CFBundleExecutable</key>
 	<string>Launcher</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon.icns</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.pcnative.cnc-remastered.steam</string>
 	<key>CFBundleName</key>
