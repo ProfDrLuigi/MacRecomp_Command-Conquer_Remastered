@@ -22,7 +22,22 @@ Open the wrapper, select the installed `CnCRemastered` folder, and wait for the 
 
 ## Availability
 
-The ARM64 app package has been built and tested locally with both games' first campaign missions. Release publication is pending. The app uses the original installed Steam folder as its game input.
+[Download the macOS ARM64 wrapper v1.0.0](https://github.com/ProfDrLuigi/MacRecomp_Command-Conquer_Remastered/releases/download/v1.0.0/CnC-Remastered-Collection-1.0.0-macos-arm64.zip) · [Release notes and checksum](https://github.com/ProfDrLuigi/MacRecomp_Command-Conquer_Remastered/releases/tag/v1.0.0)
+
+The ARM64 app package has been tested locally with both games' first campaign missions. The app uses the original installed Steam folder as its game input.
+
+## Screenshots
+
+Captured from the native wrapper running on Apple silicon.
+
+![Collection launcher with Steam import and Finder shortcut](screenshots/launcher.png)
+
+| Tiberian Dawn | Red Alert |
+| --- | --- |
+| ![Tiberian Dawn main menu](screenshots/tiberian-dawn-menu.png) | ![Red Alert main menu](screenshots/red-alert-menu.png) |
+| ![Tiberian Dawn remastered gameplay](screenshots/tiberian-dawn-gameplay.png) | ![Red Alert remastered gameplay](screenshots/red-alert-gameplay.png) |
+
+![Native Map Editor game selection](screenshots/map-editor.png)
 
 [Quiver integration](QUIVER.md) · [Development sources](dev/)
 
