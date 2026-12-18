@@ -1,0 +1,278 @@
+{
+  "format": "pcnative-cnc-launcher-assets-v1",
+  "input_name": "ClientLauncherG.exe",
+  "input_bytes": 6699368,
+  "input_sha256": "425664543f017a99ca528d49f8dfbe6297c5dda7ebf6c24a3b6e5474bec48ae2",
+  "copyright": "Original Electronic Arts/Petroglyph resources; extracted images remain private build inputs, never repository content.",
+  "assets": [
+    {
+      "name": "background.png",
+      "resource_type": 2,
+      "resource_id": 106,
+      "resource_language": 1033,
+      "role": "background",
+      "state": null,
+      "width": 560,
+      "height": 616,
+      "alpha": false,
+      "dib_bytes": 1034922,
+      "dib_sha256": "0043f92d9890ba9dbbe2a28016121de351cc51c5dce831e5d063308e6c7348b4",
+      "rgb_sha256": "c8ec4b794af9f1654f821b703b6586df9d2ce6695accb3996e0de75a56516d25"
+    },
+    {
+      "name": "tiberian-dawn-normal.png",
+      "resource_type": 2,
+      "resource_id": 107,
+      "resource_language": 1033,
+      "role": "tiberian-dawn",
+      "state": "normal",
+      "width": 255,
+      "height": 208,
+      "alpha": false,
+      "dib_bytes": 159786,
+      "dib_sha256": "ec1ea239f2617abe0aad6d8cf9db943f4b932ae12268058bd0ad71779dc2c9f0",
+      "rgb_sha256": "a0748a20cb1d9b2853352ad1a3839a140bd60c9ad3ef6154b36fb13c5632f762"
+    },
+    {
+      "name": "tiberian-dawn-hover.png",
+      "resource_type": 2,
+      "resource_id": 109,
+      "resource_language": 1033,
+      "role": "tiberian-dawn",
+      "state": "hover",
+      "width": 255,
+      "height": 208,
+      "alpha": false,
+      "dib_bytes": 159786,
+      "dib_sha256": "7adbc8724035bfd61fdf740b8ed25a36a3b9a9f9b50aa05139000249ec092b5b",
+      "rgb_sha256": "b1ab04ab9cd2cbc6e66abfd19390e800d47407838e161577d681b113f9725b69"
+    },
+    {
+      "name": "red-alert-normal.png",
+      "resource_type": 2,
+      "resource_id": 110,
+      "resource_language": 1033,
+      "role": "red-alert",
+      "state": "normal",
+      "width": 255,
+      "height": 208,
+      "alpha": false,
+      "dib_bytes": 159786,
+      "dib_sha256": "ea99be74f4521a0ef9cc7eb74e29acf2a2cd97a334a3551f03c9ab37d1c156f4",
+      "rgb_sha256": "ba26db11cdf3afc67bc897f3139c0ac97eae741cafb7b2325cc3d15afc55d87a"
+    },
+    {
+      "name": "red-alert-hover.png",
+      "resource_type": 2,
+      "resource_id": 111,
+      "resource_language": 1033,
+      "role": "red-alert",
+      "state": "hover",
+      "width": 255,
+      "height": 208,
+      "alpha": false,
+      "dib_bytes": 159786,
+      "dib_sha256": "eccfd949ca73fa944d936ca006d17573ac7cd61449e4a514f14c228882523ba0",
+      "rgb_sha256": "47754dfca87b95848f1b45e0a90c2c0039bf012846b624804bb113a772fe2bf8"
+    },
+    {
+      "name": "close-normal.png",
+      "resource_type": 2,
+      "resource_id": 112,
+      "resource_language": 1033,
+      "role": "close",
+      "state": "normal",
+      "width": 30,
+      "height": 30,
+      "alpha": false,
+      "dib_bytes": 2802,
+      "dib_sha256": "c3bd9a4f0fa27551166fa9435dc096a713a7cba4457f07056e6ab9e93ec205f3",
+      "rgb_sha256": "e41f5db31cedc6bae837d455bd4034e45b528f5eadf15905c208867f2d09abd5"
+    },
+    {
+      "name": "close-hover.png",
+      "resource_type": 2,
+      "resource_id": 113,
+      "resource_language": 1033,
+      "role": "close",
+      "state": "hover",
+      "width": 30,
+      "height": 30,
+      "alpha": false,
+      "dib_bytes": 2802,
+      "dib_sha256": "deb327b8e9a4763ccf2a6f298d0642940122bee69d09cf44425a95014827cb9d",
+      "rgb_sha256": "c6d3aaf69cdba3c84696192789d1d84314ec18bb833c3991594971a3dd34c136"
+    },
+    {
+      "name": "map-editor-normal.png",
+      "resource_type": 2,
+      "resource_id": 114,
+      "resource_language": 1033,
+      "role": "map-editor",
+      "state": "normal",
+      "width": 515,
+      "height": 99,
+      "alpha": false,
+      "dib_bytes": 153294,
+      "dib_sha256": "4905e3302caaa31a260bbbdd9ee01fa93c6e9f580cccc4b0e974cf025663565d",
+      "rgb_sha256": "e532b6400b456207e415f8403195f39a7a317711bf403925081b5361cae1ef22"
+    },
+    {
+      "name": "map-editor-hover.png",
+      "resource_type": 2,
+      "resource_id": 115,
+      "resource_language": 1033,
+      "role": "map-editor",
+      "state": "hover",
+      "width": 515,
+      "height": 99,
+      "alpha": false,
+      "dib_bytes": 153294,
+      "dib_sha256": "5adefdb51a9103c82ea85d80e7c8db7a0aba45f3f399e21c978188e59f0dabaf",
+      "rgb_sha256": "9dde66c78551500abda53fa1ed2a717deb3c096ed6016c36ebc14979da85c529"
+    }
+  ],
+  "dialog": {
+    "resource_type": 5,
+    "resource_id": 104,
+    "resource_language": 1033,
+    "sha256": "b104595a65f9fd8641d75cff4cd63c5c00fe76913708c35d8c531b56a2aeec86",
+    "template": {
+      "ver": 1,
+      "signature": 65535,
+      "style": "0x80000848",
+      "items": 5,
+      "rect_dlu": [
+        0,
+        0,
+        373,
+        380
+      ],
+      "menu": null,
+      "class": null,
+      "title": null,
+      "font": {
+        "point": 8,
+        "weight": 400,
+        "italic": 0,
+        "charset": 1,
+        "face": "MS Shell Dlg"
+      },
+      "controls": [
+        {
+          "id": 1001,
+          "style": "0x50018080",
+          "rect_dlu": [
+            16,
+            171,
+            171,
+            128
+          ],
+          "class": {
+            "ordinal": 128
+          },
+          "title": "Button1"
+        },
+        {
+          "id": 1002,
+          "style": "0x50018080",
+          "rect_dlu": [
+            189,
+            171,
+            171,
+            128
+          ],
+          "class": {
+            "ordinal": 128
+          },
+          "title": "Button2"
+        },
+        {
+          "id": 1005,
+          "style": "0x50018080",
+          "rect_dlu": [
+            16,
+            302,
+            344,
+            61
+          ],
+          "class": {
+            "ordinal": 128
+          },
+          "title": "Button3"
+        },
+        {
+          "id": 1003,
+          "style": "0x5000000e",
+          "rect_dlu": [
+            0,
+            0,
+            373,
+            319
+          ],
+          "class": {
+            "ordinal": 130
+          },
+          "title": null
+        },
+        {
+          "id": 1004,
+          "style": "0x50018080",
+          "rect_dlu": [
+            344,
+            9,
+            18,
+            18
+          ],
+          "class": {
+            "ordinal": 128
+          },
+          "title": "Close"
+        }
+      ]
+    }
+  },
+  "raster_layout": {
+    "coordinate_origin": "top-left",
+    "canvas": [
+      560,
+      616
+    ],
+    "tiberian_dawn": {
+      "rect": [
+        25,
+        277,
+        255,
+        208
+      ],
+      "evidence": "Exact RGB identity with the entire normal tile embedded in background."
+    },
+    "red_alert": {
+      "rect": [
+        284,
+        277,
+        255,
+        208
+      ],
+      "evidence": "Matching frame rows and strongest local RGB alignment; original background interior differs from the separate normal bitmap."
+    },
+    "map_editor": {
+      "rect": [
+        25,
+        489,
+        515,
+        99
+      ],
+      "evidence": "Strongest local RGB equality and absolute-difference alignment; separate bitmap overlays its embedded background version."
+    },
+    "close": {
+      "rect": [
+        516,
+        15,
+        30,
+        30
+      ],
+      "evidence": "Position inferred from original DLU control (344,9,18,18) at 6x13 base units; bitmap is not embedded in background."
+    }
+  }
+}

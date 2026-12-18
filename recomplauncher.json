@@ -1,0 +1,179 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Command & Conquer Remastered Collection (macOS)",
+  "repo": "ProfDrLuigi/MacRecomp_Command-Conquer_Remastered",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Installed Command & Conquer Remastered Collection Steam folder",
+      "help": "Select the CnCRemastered folder from your Steam installation (build 1.153.11.25007). The native importer verifies the files and keeps a local copy.",
+      "formats": [
+        {
+          "type": "folder"
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "C&C Remastered Collection.app"
+    ],
+    "args": [
+      "--play",
+      "--home={data}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "C&C Remastered Collection.app"
+    ],
+    "args": [
+      "--prepare",
+      "--game={input:game}",
+      "--home={data}"
+    ],
+    "done": [
+      "{data}/GameData/.pcnative-cnc-stage",
+      "{data}/GameData/ClientG.exe",
+      "{data}/GameData/Launcher/background.png"
+    ],
+    "keeps_copy": true
+  },
+  "games": [
+    {
+      "id": "tiberiandawn",
+      "name": "Command & Conquer: Tiberian Dawn",
+      "args": [
+        "--game",
+        "tiberian-dawn"
+      ]
+    },
+    {
+      "id": "redalert",
+      "name": "Command & Conquer: Red Alert",
+      "args": [
+        "--game",
+        "red-alert"
+      ]
+    }
+  ],
+  "system": {
+    "macos": {
+      "version": "26.6",
+      "graphics": {
+        "metal": "3"
+      }
+    }
+  },
+  "saves": [
+    "{data}/State/Saves",
+    "{data}/State/Config",
+    "{data}/State/Custom_Maps",
+    "{data}/State/Local_Custom_Maps"
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/GameData"
+      }
+    ],
+    "saves": [
+      {
+        "path": "{data}/State/Saves"
+      }
+    ]
+  },
+  "exit_codes": {
+    "20": "The Steam installation could not be imported. Check the game version, files, storage and permissions."
+  },
+  "settings": [
+    {
+      "id": "language",
+      "label": "Language",
+      "group": "Game",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Launcher preference",
+          "args": []
+        },
+        {
+          "label": "English",
+          "args": [
+            "--language",
+            "EN-US"
+          ]
+        },
+        {
+          "label": "Deutsch",
+          "args": [
+            "--language",
+            "DE-DE"
+          ]
+        },
+        {
+          "label": "Français",
+          "args": [
+            "--language",
+            "FR-FR"
+          ]
+        },
+        {
+          "label": "Español",
+          "args": [
+            "--language",
+            "ES-ES"
+          ]
+        },
+        {
+          "label": "Polski",
+          "args": [
+            "--language",
+            "PL-PL"
+          ]
+        },
+        {
+          "label": "Русский",
+          "args": [
+            "--language",
+            "RU-RU"
+          ]
+        },
+        {
+          "label": "简体中文",
+          "args": [
+            "--language",
+            "ZH-CN"
+          ]
+        },
+        {
+          "label": "繁體中文",
+          "args": [
+            "--language",
+            "ZH-TW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "display",
+      "label": "Display",
+      "group": "Graphics",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Game preference",
+          "args": []
+        },
+        {
+          "label": "Windowed",
+          "args": [
+            "--windowed"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "id": "cnc-remastered-steam",
+  "title": "Command & Conquer Remastered Collection",
+  "game_version": "1.153.11.25007 (Steam signed Windows build)",
+  "bundle_version": "1.0.0",
+  "architecture": "i386-pe32-to-arm64",
+  "deployment_target": "26.6",
+  "workflow": "ports/cnc-remastered/prepare.py",
+  "status": "experimental-static-recompile",
+  "images": [
+    {
+      "name": "ClientG.exe",
+      "sha256": "d405ed389548be51c67740bb6309de10a5f02bdfc86324a10c9ad3b663c08897",
+      "mapped_sha256": "d405ed389548be51c67740bb6309de10a5f02bdfc86324a10c9ad3b663c08897",
+      "image_base": "0x400000",
+      "load_base": "0x400000",
+      "entry_rva": "0x14b082e",
+      "size": 34797928,
+      "image_size": 36294656,
+      "relocations": 0,
+      "output": "gen"
+    },
+    {
+      "name": "tbbG.dll",
+      "sha256": "b82ee4d19dc36909fcdc4c471082a9386d631e18a66b0d7a2df2c5a8d1c7c841",
+      "mapped_sha256": "b82ee4d19dc36909fcdc4c471082a9386d631e18a66b0d7a2df2c5a8d1c7c841",
+      "image_base": "0x10000000",
+      "load_base": "0x10000000",
+      "entry_rva": "0x13c2e",
+      "size": 132968,
+      "image_size": 139264,
+      "relocations": 0,
+      "output": "tbb"
+    },
+    {
+      "name": "libcurl.dll",
+      "sha256": "f43e62faee5ab322e23b7dd572cdc2127549efa19ca6f42063772d122e32e319",
+      "mapped_sha256": "04e03b0a9301501b5658708ffb25cf9ae5e67693374a9fb0da4fa0fdcbff7890",
+      "image_base": "0x6b440000",
+      "load_base": "0x20000000",
+      "entry_rva": "0x13b0",
+      "size": 1000000,
+      "image_size": 1015808,
+      "relocations": 13103,
+      "output": "libcurl"
+    },
+    {
+      "name": "libcrypto-1_1.dll",
+      "sha256": "33e46abc3d6a86759b1693fba8942554d26cfe3909937c22cba628e3a6d8b021",
+      "mapped_sha256": "b17499279a3ac4c7cee9971ea96561ab9076c8876335a15383c7c401f4a828d1",
+      "image_base": "0x6b400000",
+      "load_base": "0x21000000",
+      "entry_rva": "0x13b0",
+      "size": 2388032,
+      "image_size": 2412544,
+      "relocations": 26000,
+      "output": "libcrypto"
+    },
+    {
+      "name": "libssl-1_1.dll",
+      "sha256": "00635a74614c9d60a45b0dc6e3cb572b2dd3bf1fac32949ddf5081beb3b02bdf",
+      "mapped_sha256": "3d54cb5bfb887f660dbf4b1c2f4b66866b0606d818db10a282eb229af52d5127",
+      "image_base": "0x6af80000",
+      "load_base": "0x22000000",
+      "entry_rva": "0x13b0",
+      "size": 496704,
+      "image_size": 512000,
+      "relocations": 7495,
+      "output": "libssl"
+    },
+    {
+      "name": "TiberianDawn.dll",
+      "sha256": "bb1cdfc62d0172d765d2ab880145962b7326ed3e63ce9369c24566140364a253",
+      "mapped_sha256": "6c1378bb635b1dbfa71b5ce929f7d1e98e4c22bb568c51da783b42fe612cc310",
+      "image_base": "0x10000000",
+      "load_base": "0x30000000",
+      "entry_rva": "0xab854",
+      "size": 1067880,
+      "image_size": 1765376,
+      "relocations": 34519,
+      "output": "tiberiandawn",
+      "line_clip_code": [
+        [
+          "0x3009d41e",
+          "0x3009d4b0",
+          "b4e4be90a19f988c6fe95cca7efbf1abbe0ab39b36ba62712ef4048e4265be13"
+        ],
+        [
+          "0x3009d5d8",
+          "0x3009d659",
+          "6f4c357dd5a3c7655f19d681074576f125c83bdb9da551a2d8c5a29aca472d16"
+        ]
+      ],
+      "classic_blitter": {
+        "code_ranges": [
+          [
+            "0x300a17ba",
+            "0x300aa498"
+          ],
+          [
+            "0x300c5000",
+            "0x300c506e"
+          ]
+        ],
+        "mode_table": [
+          "0x300a16d0",
+          16
+        ],
+        "run_tables": [
+          "0x300f0a50",
+          512
+        ],
+        "mmx_table_update": "0x300aa555",
+        "mmx_returns": {
+          "0x300c500a": [
+            "0x300a1b62"
+          ],
+          "0x300c506d": [
+            "0x300a1b46",
+            "0x300a1b62"
+          ]
+        },
+        "jump_sites": 46
+      }
+    },
+    {
+      "name": "RedAlert.dll",
+      "sha256": "4427396b1df782d244a1645138f6c762c1896efe8e2e8c95ed069120492a2f32",
+      "mapped_sha256": "716f019d74d35273063f8d4285938416ab49db31a200c7eb6c6f8692d3155265",
+      "image_base": "0x10000000",
+      "load_base": "0x31000000",
+      "entry_rva": "0xc5244",
+      "size": 1222504,
+      "image_size": 4239360,
+      "relocations": 37126,
+      "output": "redalert",
+      "cooperative_backedges": true,
+      "classic_blitter": {
+        "code_ranges": [
+          [
+            "0x310bb8aa",
+            "0x310c4588"
+          ],
+          [
+            "0x310e2000",
+            "0x310e206e"
+          ]
+        ],
+        "mode_table": [
+          "0x310bb7c0",
+          16
+        ],
+        "run_tables": [
+          "0x31113f40",
+          512
+        ],
+        "mmx_table_update": "0x310bb435",
+        "mmx_returns": {
+          "0x310e200a": [
+            "0x310bbc52"
+          ],
+          "0x310e206d": [
+            "0x310bbc36",
+            "0x310bbc52"
+          ]
+        },
+        "jump_sites": 46
+      },
+      "line_clip_entry": "0x310b87c0",
+      "line_clip_code": [
+        [
+          "0x310b886e",
+          "0x310b8900",
+          "ce1fa6c9fd523257f22aaa4e1a7fbf5e9a146c1c24308533b49591dcbf10f852"
+        ],
+        [
+          "0x310b8a28",
+          "0x310b8aa9",
+          "bb1d994c50ff397bcdcd6104a72807068f0d73fc8e2cfb77fd1951ddd4ea4148"
+        ]
+      ]
+    },
+    {
+      "name": "mss32.dll",
+      "sha256": "25abad9840db839d56e42780de93ff42a934282e4e94c43431b1117794a76abd",
+      "mapped_sha256": "74a5f1c9a5ed005b4744aeefdf51ed1547ab595fb0f2b63f2194f6dda711a4b0",
+      "image_base": "0x10000000",
+      "load_base": "0x32000000",
+      "entry_rva": "0x3a964",
+      "size": 441344,
+      "image_size": 528384,
+      "relocations": 9681,
+      "output": "mss32"
+    },
+    {
+      "name": "binkw32.dll",
+      "sha256": "0c60199bc470a30b01fa32c0e93fc9deb8c800573a0354eae9ed57132f85dc18",
+      "mapped_sha256": "6137af9f2d5bbeb66ccdc58f2556c63a2bb34edb95f673f457b4e9cace85ba74",
+      "image_base": "0x10000000",
+      "load_base": "0x33000000",
+      "entry_rva": "0x24d0",
+      "size": 226304,
+      "image_size": 299008,
+      "relocations": 2776,
+      "output": "bink"
+    },
+    {
+      "name": "bink2w32.dll",
+      "sha256": "4da38630efc9c8f79f33bd9c9f98040d39da2035b7dd660a042d9ff681ec0620",
+      "mapped_sha256": "f9cf8e1cc1a86adc9bb7238439303eefc32a94d57df1cc2c910d3964fc71db41",
+      "image_base": "0x10000000",
+      "load_base": "0x34000000",
+      "entry_rva": "0x34220",
+      "size": 304128,
+      "image_size": 421888,
+      "relocations": 2325,
+      "output": "bink2"
+    },
+    {
+      "name": "d3dx11_43.dll",
+      "sha256": "492e960cb3ccfc8c25fc83f7c464ba77c86a20411347a1a9b3e5d3e8c9180a8d",
+      "mapped_sha256": "50f6e4474d02ac213fd529c7d439813922eaa50f99da820b5fd25c71a4bf4cf5",
+      "image_base": "0x10000000",
+      "load_base": "0x35000000",
+      "entry_rva": "0x31146",
+      "size": 248672,
+      "image_size": 258048,
+      "relocations": 3257,
+      "output": "d3dx11_43"
+    },
+    {
+      "name": "InstanceServerG.exe",
+      "sha256": "8d66c63b02ca71e6cf52502bd5d7d2be499ca79822f09717c556161e37791e5d",
+      "image_base": "0x400000",
+      "entry_rva": "0xaf6bd0",
+      "size": 16625512,
+      "image_size": 19013632,
+      "load_base": "0x400000",
+      "mapped_sha256": "8d66c63b02ca71e6cf52502bd5d7d2be499ca79822f09717c556161e37791e5d",
+      "relocations": 0,
+      "output": "instance-server"
+    }
+  ],
+  "dependencies": {
+    "pcrecomp": "https://github.com/sp00nznet/pcrecomp",
+    "revision": "7f1de8658196bfbc116b426475df9c4471bb7c93",
+    "compiler": "ports/fizzwizzle/recompiler",
+    "capstone_tested": "5.0.7"
+  },
+  "external_runtime_bindings": [
+    {
+      "name": "steam_api.dll",
+      "reason": "Steam API requires a compatible native runtime binding; supplied Steam DLLs are not statically translated or patched."
+    }
+  ],
+  "validation": {
+    "host": "macOS 27.2 / Apple Silicon",
+    "gameplay": "not-yet-validated",
+    "runtime_fallback": "none",
+    "relocation": "Standard PE32 IMAGE_REL_BASED_HIGHLOW only; original installation unchanged",
+    "inventory": "16 top-level modules; native PE32 client, managed PE32+ editor; normal/delay imports, exports, TLS and versions parsed"
+  },
+  "scope": {
+    "entry": "ClientG.exe",
+    "inventory_only": [
+      "ClientLauncherG.exe",
+      "CnCTDRAMapEditor.exe"
+    ],
+    "instance_server_profile": "ports/cnc-remastered/server-profile.json",
+    "published_source_boundary": "Installed SOURCECODE contains game-logic DLLs and map editor; it does not contain the complete GlyphX Remastered client."
+  }
+}

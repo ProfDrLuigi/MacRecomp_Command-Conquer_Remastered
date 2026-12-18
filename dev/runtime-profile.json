@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "id": "cnc-remastered-runtime",
+  "description": "Pinned Microsoft PE32 C/C++ and Direct3D shader runtime inputs for private static recompilation. Original DLLs and generated code are never repository content.",
+  "compatibility_reference": "https://learn.microsoft.com/en-us/cpp/porting/binary-compat-2015-2017",
+  "images": [
+    {
+      "name": "msvcp140.dll",
+      "version": "14.32.31332.0",
+      "sha256": "83f935454ae8e450b6f042509ecf28cceff95edb2495c63a782b9d45c2eaf1c0",
+      "mapped_sha256": "d5123302dac397424d28efacc638f85bfbd6574c0edae9186620586ce8056677",
+      "image_base": "0x10000000",
+      "load_base": "0x36000000",
+      "entry_rva": "0x3c490",
+      "size": 438176,
+      "image_size": 446464,
+      "relocations": 6739,
+      "output": "msvcp140"
+    },
+    {
+      "name": "vcruntime140.dll",
+      "version": "14.32.31332.0",
+      "sha256": "8598940e498271b542f2c04998626aa680f2172d0ff4f8dbd4ffec1a196540f9",
+      "mapped_sha256": "b1d00f148285601ebe9e805ebdae43a91876e780315a6a9eb4a9140f2ec7a740",
+      "image_base": "0x10000000",
+      "load_base": "0x37000000",
+      "entry_rva": "0xf1f0",
+      "size": 80800,
+      "image_size": 86016,
+      "relocations": 1333,
+      "output": "vcruntime140",
+      "static_entrypoint_records": [
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2244",
+            "0x2248"
+          ],
+          "target": "0x3700ea00",
+          "target_prefix": "33c040c3"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x224c"
+          ],
+          "target": "0x3700bca0",
+          "target_prefix": "8a4104c3"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2250"
+          ],
+          "target": "0x3700d4c0",
+          "target_prefix": "558bec8b45083b45"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2258",
+            "0x225c",
+            "0x2280",
+            "0x2284"
+          ],
+          "target": "0x3700e9f0",
+          "target_prefix": "8b4108c3"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2260"
+          ],
+          "target": "0x3700bd00",
+          "target_prefix": "8b510885d274088b"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2264"
+          ],
+          "target": "0x3700d550",
+          "target_prefix": "558becff7108ff71"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x226c"
+          ],
+          "target": "0x3700ea10",
+          "target_prefix": "8b490485c90f85a7"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2270"
+          ],
+          "target": "0x3700eb80",
+          "target_prefix": "83c8ffc3"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2274"
+          ],
+          "target": "0x3700bcb0",
+          "target_prefix": "8b490485c90f85b2"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2278"
+          ],
+          "target": "0x3700d4e0",
+          "target_prefix": "558bec8b490485c9"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2288"
+          ],
+          "target": "0x3700bc90",
+          "target_prefix": "837904010f95c0fe"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x228c"
+          ],
+          "target": "0x3700d470",
+          "target_prefix": "558bec5183790401"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2294"
+          ],
+          "target": "0x3700ea20",
+          "target_prefix": "558bec518b410c89"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x2298"
+          ],
+          "target": "0x3700eb90",
+          "target_prefix": "8b410cc3"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x229c"
+          ],
+          "target": "0x3700bcc0",
+          "target_prefix": "538bd956578b7b08"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": [
+            "0x22a0"
+          ],
+          "target": "0x3700d500",
+          "target_prefix": "558bec53568bd957"
+        }
+      ]
+    },
+    {
+      "name": "ucrtbase.dll",
+      "version": "10.0.10240.16384",
+      "sha256": "7041885b2a8300bf12a46510228ce8d103d74e83b1baf696b84ff3e5ab785dd1",
+      "mapped_sha256": "8bf1198d9fab33078f36a7fdb5d945db5dd94bdfeb61bc01a9061af4df6c1a28",
+      "image_base": "0x10000000",
+      "load_base": "0x38000000",
+      "entry_rva": "0x2c130",
+      "size": 900288,
+      "image_size": 901120,
+      "relocations": 10551,
+      "output": "ucrtbase",
+      "static_entrypoint_records": [
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": ["0x8028", "0x8034"],
+          "target": "0x380492e0",
+          "target_prefix": "33c0c3"
+        },
+        {
+          "kind": "pe32_indirect_slots",
+          "slots": ["0x4df0"],
+          "target": "0x38035814",
+          "target_prefix": "d9c9d9f89bdfe09b9e7af7ddd9c3"
+        }
+      ]
+    },
+    {
+      "name": "d3dcompiler_43.dll",
+      "version": "9.29.952.3111",
+      "sha256": "2f23182ec6f4889397ac4bf03d62536136c5bdba825c7d2c4ef08c827f3a8a1c",
+      "mapped_sha256": "4bf1c5b72f90b0be6fed2690c3d5ca97fb19f6fab6e64615687437b6d11b4768",
+      "image_base": "0x10000000",
+      "load_base": "0x39000000",
+      "entry_rva": "0x1ec09b",
+      "size": 2106216,
+      "image_size": 2125824,
+      "relocations": 24013,
+      "output": "d3dcompiler_43",
+      "static_entrypoint_records": [
+        {
+          "kind": "pe32_mixed_records",
+          "id": "shader_operand_callbacks",
+          "region_rva": "0x7360",
+          "record_stride": 88,
+          "function_offset": 80,
+          "validated_record_count": 79,
+          "region_size": 6952,
+          "region_sha256": "c8dbb03db35f75b2334320bcd1250bf2e6ce4892645198e5453d5c645f31ca89",
+          "target_prefix": "8bff558bec",
+          "null_fields": 25,
+          "nonnull_fields": 54,
+          "extent_contract": "validated_prefix_not_array_length",
+          "first_nonmatching_field": {
+            "rva": "0x8ed8",
+            "value": "0x00040400"
+          },
+          "expected_entrypoints": [
+            "0x39196ca0",
+            "0x39196d30",
+            "0x39196d70",
+            "0x39196dd0",
+            "0x39196e90",
+            "0x39196f20",
+            "0x39197570",
+            "0x39197b00",
+            "0x39197b60",
+            "0x39197dc0",
+            "0x39197e00",
+            "0x39198320",
+            "0x391983e0",
+            "0x391985f0",
+            "0x391986d0",
+            "0x39198780",
+            "0x39198810",
+            "0x39198a80",
+            "0x39198b00",
+            "0x39198de0",
+            "0x39198fb0",
+            "0x391990a0",
+            "0x39199120",
+            "0x39199210",
+            "0x39199510",
+            "0x391995c0",
+            "0x39199660",
+            "0x391996d0",
+            "0x39199ad0",
+            "0x39199d40",
+            "0x3919a270",
+            "0x3919a370",
+            "0x3919a4c0",
+            "0x3919b7e0",
+            "0x3919bc60",
+            "0x3919c650",
+            "0x3919c9e0",
+            "0x3919cd10",
+            "0x3919d020",
+            "0x3919d420",
+            "0x3919d820",
+            "0x3919ddf0",
+            "0x3919ea20",
+            "0x391a0100",
+            "0x391a15c0",
+            "0x391a19d0"
+          ],
+          "notes": "The decoded caller forms base+uint16_index*0x58 and calls the HIGHLOW field at +0x50. The +0x54 metadata is an operand/element count, not ABI arity. The callback has four stack arguments. Index 79 is the first nonmatching field after this validated prefix, not a proven original array bound."
+        }
+      ]
+    },
+    {
+      "name": "msvcr100.dll",
+      "version": "10.0.40219.1",
+      "sha256": "60c06e0fa4449314da3a0a87c1a9d9577df99226f943637e06f61188e5862efa",
+      "mapped_sha256": "091fb270dcc8d1a44ace861c927faa7c33f30b80eb29a560b140b67fc2150e34",
+      "image_base": "0x78aa0000",
+      "load_base": "0x3a000000",
+      "entry_rva": "0x11dfc",
+      "size": 773968,
+      "image_size": 782336,
+      "relocations": 9033,
+      "output": "msvcr100"
+    }
+  ],
+  "legacy_runtime_reference": "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/"
+}
